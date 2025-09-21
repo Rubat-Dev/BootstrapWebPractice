@@ -1,0 +1,150 @@
+body{
+  overflow-x: hidden;
+}
+.main{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url("https://preview.colorlib.com/theme/startup2/img/banner/banner.png") no-repeat;
+    background-size: cover;
+}
+/* navbar */
+nav a {
+  color: white !important;
+ padding-bottom: 10px;
+}
+nav ul a:hover {
+  color: rgb(31, 97, 173) !important;
+ border-bottom: 2px solid rgb(31, 97, 173);
+}
+.myDropdown {
+  width: 180px;
+  top: 50px;
+  opacity: 0;
+  transition: all 0.3s;
+}
+.pages:hover .myDropdown {
+  opacity: 1;
+  top:30px; 
+}
+nav i{
+  font-size: 12px;
+}
+/* btn custom class */
+.btn1{
+  background: rgb(44, 44, 155);
+  color: white;
+  transition: .5s ease;
+  font-size: 18px;
+  padding: 12px 25px;
+  border: 2px solid transparent;
+  border-radius: 25px;
+}
+.btn1:hover{
+  background: transparent !important;
+  border-color: blue;
+}
+.head-1{
+  font-size: clamp(1.25rem, 0.6536rem + 2.9821vw, 3.125rem);
+}
+.head-2{
+  font-size: clamp(1.25rem, 0.9518rem + 1.4911vw, 2.1875rem);
+}
+.hero-content{
+  min-height: 84vh;
+  max-width: 800px ;
+}
+.box{
+  padding-inline: 5vw;
+}
+.VSpace-10{
+  margin-block: 100px;
+}
+.card{
+  transition: .5s ease;
+  width: 320px;
+  flex-grow: 1;
+  max-width: 350px;
+}
+/* section-2 */
+.card:hover{
+  border: 2px solid;
+  border-color: rgb(44, 44, 155);
+}
+/* section-3 */
+.left{
+  width: 50%;
+  border: 2px solid white;
+}
+.right{
+  width: 50%;
+}
+/* section-4 */
+.absolute-data{
+  transform: scale(0);
+  transition: all .5s;
+}
+.card1:hover .absolute-data{
+  transform: scale(1);
+}
+.view-btn{
+  transition: .5s all;
+}
+.view-btn:hover{
+  border: 2px solid rgb(30, 30, 170) !important;
+  color: rgb(30, 30, 170) !important;
+  background-color: white !important;
+}
+.feature-cards{
+  grid-template-columns: repeat(3,1fr);
+   gap: 20px;
+}
+
+.feature-card-1 {
+  grid-column: span 2;
+}
+/* section-6 */
+.hover-icons{
+  opacity: 0;
+  width: 90%;
+  transition: 1s all;
+  top: 280px;
+}
+.sec5Card:hover .hover-icons{
+  opacity: 1;
+  top: 240px;
+}
+.sec-7{
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.5)), url("https://preview.colorlib.com/theme/startup2/img/testmonial/banner.png") no-repeat;
+  background-size: cover;
+  height: 80vh;
+}
+/* section-8 */
+
+.icon{
+  width: 40px;
+  height: 40px;
+  transition: .5s all;
+}
+.icon:hover{
+  border-color:transparent !important;
+  background: rgb(27, 27, 151);
+}
+textarea{
+  resize: none;
+}
+
+
+
+
+
+@media (max-width:768px) {
+  /* section-2 */
+ .feature-cards{
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ }
+ .feature-card-1 {
+  grid-column: 1 / -1;
+}
+}
+/* section-5 */
+@media (min-width:992px){
+ .cam-img{height: 500px !important;}
+}
